@@ -27,20 +27,13 @@
 
 ## 🚀 Featured projects
 
-<p align="center">
-  <a href="https://github.com/Neinstat/query-truck-game"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Neinstat&repo=query-truck-game&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=f4b6a6&icon_color=f4b6a6" alt="Query Truck" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/Neinstat/Portfolio-Website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Neinstat&repo=Portfolio-Website&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=79a8ff&icon_color=79a8ff" alt="Portfolio Website" /></a>
-  <a href="https://github.com/bielnzar/spark-dti"><img src="https://github-readme-stats.vercel.app/api/pin/?username=bielnzar&repo=spark-dti&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=79a8ff&icon_color=79a8ff" alt="spark-dti" /></a>
-</p>
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Query Truck**](https://github.com/Neinstat/query-truck-game) | A first-person 3D web game for learning SQL: run a food truck and answer customers' orders with real PostgreSQL in the browser | TypeScript · Three.js · PGlite |
+| [**Portfolio Website**](https://github.com/Neinstat/Portfolio-Website) | My personal portfolio site | JavaScript |
+| [**spark-dti**](https://github.com/bielnzar/spark-dti) | Capstone Project A, team 1 | Python |
 
 ## 📈 GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Neinstat&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=f4b6a6&icon_color=79a8ff&ring_color=f4b6a6" height="170" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Neinstat&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=f4b6a6" height="170" alt="Top languages" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Neinstat&theme=github-dark-blue&hide_border=true&background=0d1117&ring=f4b6a6&fire=f4b6a6&currStreakLabel=f4b6a6&currStreakNum=ffffff&sideNums=79a8ff&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" alt="Contribution streak" />
